@@ -10,10 +10,9 @@ Portal de feriados e datas comemorativas com filtros por estado e município, ca
 
 [Abrir portal](https://1tallo.github.io/calendario-brasil/) · [Explorar a API](https://1tallo.github.io/calendario-brasil/api.html) · [Ver código-fonte](https://github.com/1tallo/calendario-brasil)
 
-## Outros projetos
+## Outro projeto
 
 - [Placa de Aviso](https://github.com/1tallo/PLACA-DE-AVISO) — interface para montar e pré-visualizar avisos.
-- [MediCenter](https://github.com/1tallo/MediCenter) — projeto de prática front-end com uma página para uma clínica.
 
 ## Tecnologias usadas nos projetos
 
